@@ -1,1 +1,0 @@
-Customer Segmentation Study Case
