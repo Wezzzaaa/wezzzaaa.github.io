@@ -1,1 +1,0 @@
-Salla Study Case
