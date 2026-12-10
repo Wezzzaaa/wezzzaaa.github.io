@@ -1,1 +1,0 @@
-Talabat Case Study
